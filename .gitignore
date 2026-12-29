@@ -1,12 +1,23 @@
 # Python
 venv/
+.venv/
 __pycache__/
 *.pyc
-.env
 
-# Node
+# Environment variables
+.env
+.env.*
+
+# Node.js
 node_modules/
 dist/
+build/
 
 # Mac
 .DS_Store
+
+# AI models
+*.pt
+*.pth
+*.onnx
+*.safetensors
